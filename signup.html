@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2f5233">
+  <title>Holiday Haven | Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="account-page signup-page">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>✦</span> Holiday Haven</a>
+    <a class="top-link" href="about.html">Discover the magic of Christmas <span>↗</span></a>
+  </header>
+
+  <main class="signup-layout">
+    <section class="signup-intro">
+      <p class="eyebrow">✦ YOU'RE INVITED ✦</p>
+      <h1>Be part of<br><em>the celebration.</em></h1>
+      <p>Create an account to visit Holiday Haven and browse our Christmas photo album—a festive collection of Filipino holiday scenes, traditions, and memories.</p>
+      <div class="mini-photo">
+        <img src="christmas-12.jpg" alt="Colorful Filipino parol lanterns glowing at night">
+        <span>Let the Christmas lights lead the way.</span>
+      </div>
+    </section>
+
+    <section class="form-card signup-card">
+      <p class="card-kicker">JOIN THE HOLIDAY HAVEN FAMILY</p>
+      <h2>Create an Account</h2>
+      <p class="card-intro">Sign up to get access to our Christmas gallery.</p>
+      <form action="index.html" method="get" class="signup-form">
+        <div class="field">
+          <label for="first-name">First Name</label>
+          <input id="first-name" name="first-name" type="text" placeholder="First name" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="last-name">Last Name</label>
+          <input id="last-name" name="last-name" type="text" placeholder="Last name" autocomplete="family-name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="new-username">Username</label>
+          <input id="new-username" name="username" type="text" placeholder="Choose a username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="new-password">Password</label>
+          <input id="new-password" name="password" type="password" placeholder="Create a password" autocomplete="new-password" required>
+        </div>
+        <div class="field">
+          <label for="confirm-password">Confirm Password</label>
+          <input id="confirm-password" name="confirm-password" type="password" placeholder="Repeat password" autocomplete="new-password" required>
+        </div>
+        <div class="field">
+          <label for="sex">Sex</label>
+          <select id="sex" name="sex" required>
+            <option value="" selected disabled>Select</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Prefer not to say</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="birthday">Birthday</label>
+          <input id="birthday" name="birthday" type="date" required>
+        </div>
+        <button class="primary-button signup-submit" type="submit">Submit Sign Up <span>→</span></button>
+      </form>
+      <p class="back-login">Already have an account? <a href="index.html">Back to Log In</a></p>
+    </section>
+  </main>
+
+  <footer class="simple-footer">
+    <span>© 2026 HOLIDAY HAVEN</span>
+    <span>MADE WITH CHRISTMAS CHEER <b>✦</b></span>
+  </footer>
+</body>
+</html>
